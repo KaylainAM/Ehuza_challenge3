@@ -1,76 +1,16 @@
 {
   "products": [
-    {
-      "id": 1,
-      "title": "Wireless Headphones",
-      "category": "Electronics",
-      "price": 89.99
-    },
-    {
-      "id": 2,
-      "title": "USB-C Cable",
-      "category": "Electronics",
-      "price": 12.99
-    },
-    {
-      "id": 3,
-      "title": "Gaming Mouse",
-      "category": "Electronics",
-      "price": 45.50
-    },
-    {
-      "id": 4,
-      "title": "Office Chair",
-      "category": "Furniture",
-      "price": 199.99
-    },
-    {
-      "id": 5,
-      "title": "Standing Desk",
-      "category": "Furniture",
-      "price": 349.99
-    },
-    {
-      "id": 6,
-      "title": "Mechanical Keyboard",
-      "category": "Electronics",
-      "price": 129.99
-    },
-    {
-      "id": 7,
-      "title": "4K Monitor",
-      "category": "Electronics",
-      "price": 449.99
-    },
-    {
-      "id": 8,
-      "title": "Desk Lamp",
-      "category": "Furniture",
-      "price": 39.99
-    },
-    {
-      "id": 9,
-      "title": "Webcam HD",
-      "category": "Electronics",
-      "price": 79.99
-    },
-    {
-      "id": 10,
-      "title": "Bookshelf",
-      "category": "Furniture",
-      "price": 149.99
-    },
-    {
-      "id": 11,
-      "title": "Laptop Stand",
-      "category": "Furniture",
-      "price": 59.99
-    },
-    {
-      "id": 12,
-      "title": "External SSD 1TB",
-      "category": "Electronics",
-      "price": 119.99
-    }
+    { "id": 1, "title": "Wireless Noise-Cancelling Headphones", "category": "Electronics", "price": 280000 },
+    { "id": 2, "title": "Organic Cotton T-Shirt", "category": "Clothing", "price": 35000 },
+    { "id": 3, "title": "The Design of Everyday Things", "category": "Books", "price": 22000 },
+    { "id": 4, "title": "Smart Garden Irrigation System", "category": "Home & Garden", "price": 95000 },
+    { "id": 5, "title": "Carbon Fiber Road Bike", "category": "Sports", "price": 1450000 },
+    { "id": 6, "title": "LEGO Architecture Set", "category": "Toys", "price": 85000 },
+    { "id": 7, "title": "Cold Brew Coffee Maker", "category": "Food", "price": 52000 },
+    { "id": 8, "title": "Vitamin C Serum", "category": "Beauty", "price": 42000 },
+    { "id": 9, "title": "4K OLED Monitor 27\"", "category": "Electronics", "price": 890000 },
+    { "id": 10, "title": "Running Shoes Pro", "category": "Sports", "price": 145000 },
+    { "id": 11, "title": "Bamboo Cutting Board", "category": "Home & Garden", "price": 25000 },
+    { "id": 12, "title": "JavaScript: The Good Parts", "category": "Books", "price": 18000 }
   ]
 }
